@@ -1,4 +1,4 @@
-/* Configuración general */
+
 * {
     margin: 0;
     padding: 0;
@@ -15,7 +15,6 @@ body {
     min-height: 100vh;
 }
 
-/* Encabezado */
 .header {
     background-color: #1a252f;
     color: #ffffff;
@@ -37,7 +36,6 @@ body {
     font-size: 1.8rem;
 }
 
-/* Navegación */
 .navbar ul {
     display: flex;
     list-style: none;
@@ -57,15 +55,13 @@ body {
     background-color: #34495e;
 }
 
-/* Contenido Principal */
 .content {
     max-width: 900px;
     margin: 30px auto;
     padding: 0 20px;
-    flex: 1; /* Empuja el footer hacia abajo */
+    flex: 1;
 }
 
-/* Tarjetas de información */
 .card {
     background-color: #ffffff;
     padding: 25px;
@@ -98,11 +94,48 @@ body {
     margin-bottom: 5px;
 }
 
-/* Pie de página (Footer) */
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%; 
+    border: 4px solid #3498db;
+    display: block;
+    margin: 15px auto 20px auto; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.skill-tag {
+    background-color: #e8f4fc;
+    color: #2980b9;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid #bce1f7;
+}
+
 .footer {
     background-color: #1a252f;
     color: #bdc3c7;
     text-align: center;
     padding: 15px 0;
     margin-top: auto;
+}
+
+.footer a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
 }

@@ -3,34 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bienvenido a mi Página</title>
+    <title>Bienvenido a mi Página - Danilo Torres</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-    <!-- Encabezado con menú -->
     <header class="header">
         <div class="header-container">
-            <h1>Bienvenido a mi Pagina</h1>
+            <h1>Bienvenido a mi Página</h1>
             <nav class="navbar">
                 <ul>
                     <li><a href="#inicio">Inicio</a></li>
                     <li><a href="#acerca-de">Acerca de</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="mailto:tu-correo@ejemplo.com">Contacto</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- Contenido principal -->
     <main class="content" id="inicio">
         
-        <section class="card" id="acerca-de">
-            <h2>Acerca de mi</h2>
-            <p>
-                Mi nombre es Danilo Yaid Torres Rojas, soy estudiante de Ingeniería de Sistemas e Informática de la Universidad Continental. 
-                La razón por la cual estudio esta carrera es porque me apasiona la tecnología y encontrarle una solución simple y fácil de entender para todos a los problemas que se puedan presentar.
-            </p>
+
+        <section class="card profile-card" id="acerca-de">
+            <div class="profile-info">
+                <h2>Acerca de mi</h2>
+
+                <img src="mi-foto.jpg" alt="Foto de Danilo Yaid Torres Rojas" class="profile-img">
+                
+                <p>
+                    Mi nombre es Danilo Yaid Torres Rojas, soy estudiante de Ingeniería de Sistemas e Informática de la Universidad Continental. 
+                    La razón por la cual estudio esta carrera es porque me apasiona la tecnología y encontrarle una solución simple y fácil de entender para todos a los problemas que se puedan presentar.
+                </p>
+            </div>
         </section>
 
         <section class="card">
@@ -45,15 +50,25 @@
             <h3>Certificaciones</h3>
             <p>También cuento con una certificación en Cisco de Python que fue un curso que desarrollé en la universidad:</p>
             <ul>
-                <li>Programación en Python</li>
+                <li>Programación en Python (Cisco)</li>
             </ul>
+        </section>
+
+        <section class="card" id="habilidades">
+            <h3>Habilidades Técnicas</h3>
+            <div class="skills-container">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL Server</span>
+                <span class="skill-tag">Bases de Datos</span>
+                <span class="skill-tag">HTML5 & CSS3</span>
+                <span class="skill-tag">Resolución de Problemas</span>
+            </div>
         </section>
 
     </main>
 
-    <!-- Pie de página -->
     <footer class="footer">
-        <p>Derechos reservados &copy; 2026 Mi pagina Web</p>
+        <p>Derechos reservados &copy; 2026 Mi página Web | <a href="mailto:60910887@continental.edu.pe">Contacto</a></p>
     </footer>
 
 </body>
